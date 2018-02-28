@@ -17,19 +17,7 @@ Later I needed that RasPi elsewhere and decided to build the new
 controller with ESP8266. And yes, a RasPi is a huge overkill for this kind
 of a simple job.
 
-## Solution
-
-### Hardware
-
- - ESP8266 project board a.k.a. NodeMCU
- - DC-DC step down converter
- - Solid state relay module connected to pins D1 and D2.
-
-### Software
-
-The ESP8266 stays on access point mode and acts as a captive portal.
-There is an html form where the message can be changed. See comments in the
-code to see the functionality.
+See information for [Hardware] and [Software].
 
 [![Morseporo](img/morsepoross1.png)](https://www.youtube.com/watch?v=tmzrrxh1zJA)
 
