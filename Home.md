@@ -19,7 +19,7 @@ Later I needed that RasPi elsewhere and decided to build the new
 controller with ESP8266. And yes, a RasPi is a huge overkill for this kind
 of a simple job.
 
-See information for [Hardware] and [Software].
+See information for [Hardware](Hardware) and [Software](Software).
 
 [![Morseporo](img/morsepoross1.png)](https://www.youtube.com/watch?v=tmzrrxh1zJA)
 
