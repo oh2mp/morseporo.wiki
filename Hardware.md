@@ -1,5 +1,3 @@
-# Hardware
-
 ESP8266 project board a.k.a. NodeMCU is available eg. [here](https://www.banggood.com/Geekcreit-Doit-NodeMcu-Lua-ESP8266-ESP-12E-WIFI-Development-Board-p-985891.html?p=6H24052869562201510Z)
 and sold for $3.79 when writing this.
 
