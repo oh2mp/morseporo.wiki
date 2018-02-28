@@ -1,6 +1,8 @@
 # Morseporo
 A simple WLAN-configurable morse blinker for ESP8266
 
+**CAUTION! Don't control mains voltage with this unless you *really* know what you are doing!**
+
 Morseporo is Finnish for morse reindeer. The name is because this was originally made for blinking a LED reindeer.
 
 ## Background

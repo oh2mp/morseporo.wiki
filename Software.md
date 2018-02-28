@@ -3,7 +3,7 @@ The code is commented so if you are interested about about it, read the comment 
 ## Usage
 
 The ESP8266 stays on access point mode and acts as a captive portal. Default SSID is OH99PORO and
-password is sharkhook. Those can be edited from the source.
+password is *sharkhook*. Those can be changed from the source.
 
 Just connect to the access point by opening the web browser to any url or the real ip address.
 There is a form where the message can be changed. It allows only letters, numbers and several punctuation
